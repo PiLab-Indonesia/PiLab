@@ -37,7 +37,7 @@ const Footer = () => {
                 <MessageCircle size={20} />
               </a>
               <a
-                href="mailto:info@raspberrypi-indonesia.org"
+                href="mailto:security@pi3.my.id"
                 className="text-gray-300 hover:text-white transition-colors duration-200"
               >
                 <Mail size={20} />
@@ -53,6 +53,7 @@ const Footer = () => {
               <li><Link to="/about" className="text-gray-300 hover:text-white transition-colors duration-200">Tentang Kami</Link></li>
               <li><Link to="/projects" className="text-gray-300 hover:text-white transition-colors duration-200">Proyek</Link></li>
               <li><Link to="/blog" className="text-gray-300 hover:text-white transition-colors duration-200">Blog</Link></li>
+              <li><Link to="/vdp" className="text-gray-300 hover:text-white transition-colors duration-200">Security</Link></li>
               <li><Link to="/contact" className="text-gray-300 hover:text-white transition-colors duration-200">Kontak</Link></li>
             </ul>
           </div>
@@ -63,7 +64,7 @@ const Footer = () => {
             <div className="space-y-2">
               <div className="flex items-center space-x-2">
                 <Mail size={16} />
-                <span className="text-gray-300">info@raspberrypi-indonesia.org</span>
+                <span className="text-gray-300">security@pi3.my.id</span>
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin size={16} />

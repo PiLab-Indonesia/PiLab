@@ -14,6 +14,7 @@ const Header = () => {
     { name: 'Tentang', href: '/about' },
     { name: 'Proyek', href: '/projects' },
     { name: 'Blog', href: '/blog' },
+    { name: 'Security', href: '/vdp' },
     { name: 'Kontak', href: '/contact' },
   ];
 

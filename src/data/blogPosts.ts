@@ -665,7 +665,7 @@ Tim volunteer dari komunitas yang akan membantu peserta secara individual selama
 
 **Questions?** Reach out melalui:
 - **Discord:** @workshop-organizer
-- **Email:** workshop@raspberrypi-indonesia.org
+- **Email:** security@pi3.my.id
 - **WhatsApp:** +62-xxx-xxxx-xxxx (workshop hotline)
 
 ## Sponsor dan Partner

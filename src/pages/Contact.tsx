@@ -134,7 +134,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900">Email</h3>
-                    <p className="text-gray-600">info@raspberrypi-indonesia.org</p>
+                    <p className="text-gray-600">security@pi3.my.id</p>
                     <p className="text-sm text-gray-500 mt-1">
                       Kami akan merespons dalam 24 jam
                     </p>
